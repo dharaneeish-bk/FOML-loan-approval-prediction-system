@@ -43,7 +43,7 @@ The trained model is integrated with a **FastAPI backend** and an interactive **
 
 ## ✨ Features
 
- **Applicant Data Analysis**  
+* **Applicant Data Analysis**  
 Processes multiple financial, employment, and loan-related applicant parameters.
 
  **Machine Learning Prediction**  
