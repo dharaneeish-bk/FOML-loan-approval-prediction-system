@@ -43,28 +43,28 @@ The trained model is integrated with a **FastAPI backend** and an interactive **
 
 ## ✨ Features
 
-📋 **Applicant Data Analysis**  
+ **Applicant Data Analysis**  
 Processes multiple financial, employment, and loan-related applicant parameters.
 
-🧠 **Machine Learning Prediction**  
+ **Machine Learning Prediction**  
 Uses a Decision Tree Classifier to evaluate applicant creditworthiness and predict loan approval outcomes.
 
-📊 **Calibrated Confidence Scores**  
+ **Calibrated Confidence Scores**  
 Applies isotonic regression through CalibratedClassifierCV to generate more reliable probabilistic confidence scores.
 
-🔍 **Key Factor Analysis**  
+ **Key Factor Analysis**  
 Highlights important applicant attributes influencing the prediction outcome.
 
-⚡ **Real-Time Predictions**  
+ **Real-Time Predictions**  
 Uses a FastAPI REST endpoint to process applicant data and return immediate predictions.
 
-📈 **Interactive Confidence Visualization**  
+ **Interactive Confidence Visualization**  
 Displays prediction confidence through an intuitive visual confidence arc.
 
-👤 **Applicant Snapshot**  
+ **Applicant Snapshot**  
 Provides a structured overview of key applicant financial and loan information.
 
-🌐 **Full-Stack Integration**  
+ **Full-Stack Integration**  
 Connects a React frontend with a FastAPI machine learning backend through REST APIs.
 
 ---
@@ -159,13 +159,13 @@ The model achieved strong predictive performance, while 10-fold cross-validation
 
 ## 🎯 Future Scope
 
-- 🧠 Integration of advanced ensemble learning models
-- 🔍 Implementation of SHAP-based model explainability
-- 📊 Advanced applicant risk assessment and visualization
-- 🏦 Integration with real-world financial datasets
-- ⚖️ Fairness and bias evaluation across applicant groups
-- 🔐 Enhanced authentication and data security
-- ☁️ Cloud deployment for scalable real-time predictions
+-  Integration of advanced ensemble learning models
+-  Implementation of SHAP-based model explainability
+-  Advanced applicant risk assessment and visualization
+-  Integration with real-world financial datasets
+-  Fairness and bias evaluation across applicant groups
+-  Enhanced authentication and data security
+-  Cloud deployment for scalable real-time predictions
 
 ---
 
