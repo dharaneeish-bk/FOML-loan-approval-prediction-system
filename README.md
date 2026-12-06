@@ -46,25 +46,25 @@ The trained model is integrated with a **FastAPI backend** and an interactive **
 * **Applicant Data Analysis**  
 Processes multiple financial, employment, and loan-related applicant parameters.
 
- **Machine Learning Prediction**  
+* **Machine Learning Prediction**  
 Uses a Decision Tree Classifier to evaluate applicant creditworthiness and predict loan approval outcomes.
 
- **Calibrated Confidence Scores**  
+* **Calibrated Confidence Scores**  
 Applies isotonic regression through CalibratedClassifierCV to generate more reliable probabilistic confidence scores.
 
- **Key Factor Analysis**  
+* **Key Factor Analysis**  
 Highlights important applicant attributes influencing the prediction outcome.
 
- **Real-Time Predictions**  
+* **Real-Time Predictions**  
 Uses a FastAPI REST endpoint to process applicant data and return immediate predictions.
 
- **Interactive Confidence Visualization**  
+* **Interactive Confidence Visualization**  
 Displays prediction confidence through an intuitive visual confidence arc.
 
- **Applicant Snapshot**  
+* **Applicant Snapshot**  
 Provides a structured overview of key applicant financial and loan information.
 
- **Full-Stack Integration**  
+* **Full-Stack Integration**  
 Connects a React frontend with a FastAPI machine learning backend through REST APIs.
 
 ---
